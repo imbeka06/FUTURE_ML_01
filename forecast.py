@@ -44,3 +44,10 @@ output_filename = 'forecast_results_for_powerbi.csv'
 forecast[['ds', 'yhat', 'yhat_lower', 'yhat_upper', 'trend']].to_csv(output_filename, index=False)
 
 print(f"Success! Data exported to {output_filename}")
+# Merging the actual data with the forecast for comparison
+# I save the 'ds' (date), 'yhat' (prediction), 'trend', and 'seasonalities'
+output = forecast[['ds', 'yhat', 'yhat_lower', 'yhat_upper', 'trend']]
+
+# Save to CSV
+output.to_csv('final_forecast_data.csv', index=False)
+print("Data exported successfully for Power BI!")
