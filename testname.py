@@ -1,6 +1,6 @@
 import pandas as pd
 
-# Load the file
+# Load the my file
 df = pd.read_csv('train.csv')
 
 # Print the column names
